@@ -1665,7 +1665,24 @@ components:
                 description: Flag to determine whether the matcher is active or passive
         subjectInfo:
           type: object
-          description: Customer Input Personal Identification Information
+          description: >-
+            Customer Input Personal Identification Information. When
+            `subjectInfo` is provided, all ten required fields (firstName,
+            lastName, fullName, middleName, dateOfBirth, addressLine1,
+            stateProvince, city, postalCode, country) must be sent. If a value
+            is not available, send an empty string (""). Omitting any of these
+            fields returns a 400 Bad Request.
+          required:
+            - firstName
+            - lastName
+            - fullName
+            - middleName
+            - dateOfBirth
+            - addressLine1
+            - stateProvince
+            - city
+            - postalCode
+            - country
           properties:
             firstName:
               type: string
@@ -1725,7 +1742,13 @@ components:
               example: Molenaar
         subjectInfoList:
           type: array
-          description: List of Customer Input Personal Identification Information
+          description: >-
+            List of Customer Input Personal Identification Information. Each
+            item must include all ten required fields (firstName, lastName,
+            fullName, middleName, dateOfBirth, addressLine1, stateProvince,
+            city, postalCode, country). If a value is not available, send an
+            empty string (""). Omitting any of these fields returns a 400 Bad
+            Request.
           default: []
           example:
             - firstName: John1
@@ -1750,6 +1773,17 @@ components:
               country: CA
           items:
             type: object
+            required:
+              - firstName
+              - lastName
+              - fullName
+              - middleName
+              - dateOfBirth
+              - addressLine1
+              - stateProvince
+              - city
+              - postalCode
+              - country
             properties:
               firstName:
                 type: string

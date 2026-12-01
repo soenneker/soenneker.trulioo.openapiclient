@@ -1207,7 +1207,7 @@
             "items": {
               "$ref": "#/components/schemas/TransactionConfigurationSubjectInfoListItem"
             },
-            "description": "List of Customer Input Personal Identification Information",
+            "description": "List of Customer Input Personal Identification Information. Each item must include all ten required fields (firstName, lastName, fullName, middleName, dateOfBirth, addressLine1, stateProvince, city, postalCode, country). If a value is not available, send an empty string (\u0022\u0022). Omitting any of these fields returns a 400 Bad Request.",
             "default": [],
             "example": [
               {
@@ -1487,6 +1487,18 @@
         }
       },
       "TransactionConfigurationSubjectInfo": {
+        "required": [
+          "firstName",
+          "lastName",
+          "fullName",
+          "middleName",
+          "dateOfBirth",
+          "addressLine1",
+          "stateProvince",
+          "city",
+          "postalCode",
+          "country"
+        ],
         "type": "object",
         "properties": {
           "firstName": {
@@ -1560,9 +1572,21 @@
             "example": "Molenaar"
           }
         },
-        "description": "Customer Input Personal Identification Information"
+        "description": "Customer Input Personal Identification Information. When \u0060subjectInfo\u0060 is provided, all ten required fields (firstName, lastName, fullName, middleName, dateOfBirth, addressLine1, stateProvince, city, postalCode, country) must be sent. If a value is not available, send an empty string (\u0022\u0022). Omitting any of these fields returns a 400 Bad Request."
       },
       "TransactionConfigurationSubjectInfoListItem": {
+        "required": [
+          "firstName",
+          "lastName",
+          "fullName",
+          "middleName",
+          "dateOfBirth",
+          "addressLine1",
+          "stateProvince",
+          "city",
+          "postalCode",
+          "country"
+        ],
         "type": "object",
         "properties": {
           "firstName": {

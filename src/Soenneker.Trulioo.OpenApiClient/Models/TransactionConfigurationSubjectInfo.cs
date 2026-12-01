@@ -8,7 +8,7 @@ using System;
 namespace Soenneker.Trulioo.OpenApiClient.Models
 {
     /// <summary>
-    /// Customer Input Personal Identification Information
+    /// Customer Input Personal Identification Information. When `subjectInfo` is provided, all ten required fields (firstName, lastName, fullName, middleName, dateOfBirth, addressLine1, stateProvince, city, postalCode, country) must be sent. If a value is not available, send an empty string (&quot;&quot;). Omitting any of these fields returns a 400 Bad Request.
     /// </summary>
     [global::System.CodeDom.Compiler.GeneratedCode("Kiota", "1.0.0")]
     public partial class TransactionConfigurationSubjectInfo : IAdditionalDataHolder, IParsable

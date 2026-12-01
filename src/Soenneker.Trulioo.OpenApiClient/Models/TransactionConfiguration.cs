@@ -97,7 +97,7 @@ namespace Soenneker.Trulioo.OpenApiClient.Models
         public global::Soenneker.Trulioo.OpenApiClient.Models.TransactionConfigurationSelfieVerification SelfieVerification { get => _explicitNullValueSelfieVerification; set { _explicitNullValueSelfieVerification = value; AdditionalData?.Remove("selfieVerification"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("selfieVerification"); else _explicitNullProperties?.Remove("selfieVerification"); } }
         private global::Soenneker.Trulioo.OpenApiClient.Models.TransactionConfigurationSelfieVerification _explicitNullValueSelfieVerification = default!;
 #endif
-        /// <summary>Customer Input Personal Identification Information</summary>
+        /// <summary>Customer Input Personal Identification Information. When `subjectInfo` is provided, all ten required fields (firstName, lastName, fullName, middleName, dateOfBirth, addressLine1, stateProvince, city, postalCode, country) must be sent. If a value is not available, send an empty string (&quot;&quot;). Omitting any of these fields returns a 400 Bad Request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public global::Soenneker.Trulioo.OpenApiClient.Models.TransactionConfigurationSubjectInfo? SubjectInfo { get => _explicitNullValueSubjectInfo; set { _explicitNullValueSubjectInfo = value; AdditionalData?.Remove("subjectInfo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subjectInfo"); else _explicitNullProperties?.Remove("subjectInfo"); } }
@@ -107,7 +107,7 @@ namespace Soenneker.Trulioo.OpenApiClient.Models
         public global::Soenneker.Trulioo.OpenApiClient.Models.TransactionConfigurationSubjectInfo SubjectInfo { get => _explicitNullValueSubjectInfo; set { _explicitNullValueSubjectInfo = value; AdditionalData?.Remove("subjectInfo"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subjectInfo"); else _explicitNullProperties?.Remove("subjectInfo"); } }
         private global::Soenneker.Trulioo.OpenApiClient.Models.TransactionConfigurationSubjectInfo _explicitNullValueSubjectInfo = default!;
 #endif
-        /// <summary>List of Customer Input Personal Identification Information</summary>
+        /// <summary>List of Customer Input Personal Identification Information. Each item must include all ten required fields (firstName, lastName, fullName, middleName, dateOfBirth, addressLine1, stateProvince, city, postalCode, country). If a value is not available, send an empty string (&quot;&quot;). Omitting any of these fields returns a 400 Bad Request.</summary>
 #if NETSTANDARD2_1_OR_GREATER || NETCOREAPP3_1_OR_GREATER
 #nullable enable
         public List<global::Soenneker.Trulioo.OpenApiClient.Models.TransactionConfigurationSubjectInfoListItem>? SubjectInfoList { get => _explicitNullValueSubjectInfoList; set { _explicitNullValueSubjectInfoList = value; AdditionalData?.Remove("subjectInfoList"); if (value is null) (_explicitNullProperties ??= new global::System.Collections.Generic.HashSet<string>()).Add("subjectInfoList"); else _explicitNullProperties?.Remove("subjectInfoList"); } }
