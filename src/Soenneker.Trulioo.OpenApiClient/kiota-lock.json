@@ -2,7 +2,7 @@
   "descriptionHash": "2A8B965738BE84C9E15C4C1BE11062EAD9D2257ED2341AA01BC15C064B283E35E65981EDACC67537F9E09FB23A2B482AF282F8EF8CB0EC7C3FC58038AD535696",
   "descriptionLocation": "../../fixed.json",
   "lockFileVersion": "1.0.0",
-  "kiotaVersion": "1.39.0",
+  "kiotaVersion": "1.40.0",
   "clientClassName": "TruliooOpenApiClient",
   "typeAccessModifier": "Public",
   "clientNamespaceName": "Soenneker.Trulioo.OpenApiClient",
